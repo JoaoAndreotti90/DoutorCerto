@@ -1,0 +1,249 @@
+.container.mt-5 {
+  animation: fadeIn 0.5s ease-out;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  background: white;
+}
+
+.card.shadow-sm {
+  box-shadow: 0 3px 12px rgba(44, 95, 141, 0.08) !important;
+}
+
+.card-body.text-center {
+  padding: 2.5rem 2rem;
+}
+
+.rounded-circle {
+  border: 4px solid #f1f3f5 !important;
+  box-shadow: 0 3px 10px rgba(44, 95, 141, 0.1) !important;
+}
+
+.bg-light.rounded-circle {
+  background: linear-gradient(135deg, #e8f4f8 0%, #d4e9f1 100%) !important;
+  color: #2c5f8d;
+  font-weight: 700;
+}
+
+.card-body h2 {
+  font-weight: 700;
+  color: #1e3a5f;
+  margin: 1rem 0;
+  font-size: 2rem;
+}
+
+.badge {
+  font-size: 1rem;
+  padding: 0.7rem 1.5rem;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.badge.bg-primary {
+  background: linear-gradient(135deg, #2c5f8d 0%, #1e4a6d 100%) !important;
+}
+
+.text-muted {
+  color: #6b7280 !important;
+  font-size: 0.95rem;
+}
+
+.text-muted p {
+  margin: 0.5rem 0;
+}
+
+.border-top {
+  border-color: #f1f3f5 !important;
+}
+
+.text-start h6 {
+  color: #1e3a5f;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.text-start p {
+  color: #4b5563;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+.card-header {
+  background: white !important;
+  border-bottom: 2px solid #f1f3f5 !important;
+  padding: 1.5rem 2rem;
+}
+
+.card-header h4 {
+  font-weight: 700;
+  color: #1e3a5f;
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.form-control {
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  background: #f8fafb;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  background: white;
+  border-color: #2c5f8d;
+  box-shadow: 0 0 0 3px rgba(44, 95, 141, 0.08);
+  outline: none;
+}
+
+textarea.form-control {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.btn {
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 2px 8px rgba(34, 197, 94, 0.2);
+}
+
+.btn-success:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3);
+}
+
+.btn-outline-primary {
+  color: #2c5f8d;
+  border: 2px solid #2c5f8d;
+  background: white;
+}
+
+.btn-outline-primary:hover {
+  background: #2c5f8d;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.btn-outline-primary.btn-sm {
+  padding: 0.5rem 1.25rem;
+  font-size: 0.9rem;
+}
+
+.bg-light.rounded.border {
+  background: linear-gradient(135deg, #f0f7fb 0%, #e8f4f8 100%) !important;
+  border: 2px solid #d1e7f5 !important;
+  border-radius: 10px !important;
+  padding: 1.5rem;
+}
+
+.bg-light h6 {
+  color: #2c5f8d;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.list-group-item {
+  border: none;
+  border-bottom: 1px solid #f1f3f5 !important;
+  padding: 1.5rem 0;
+}
+
+.list-group-item:last-child {
+  border-bottom: none !important;
+}
+
+.list-group-item strong {
+  color: #1e3a5f;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.list-group-item small {
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.list-group-item p {
+  color: #4b5563;
+  margin-top: 0.75rem;
+  line-height: 1.6;
+}
+
+.alert {
+  border: none;
+  border-radius: 8px;
+  padding: 1rem 1.5rem;
+  font-weight: 500;
+}
+
+.alert-success {
+  background: #f0fdf4;
+  color: #166534;
+  border-left: 3px solid #22c55e;
+}
+
+.alert-danger {
+  background: #fef2f2;
+  color: #991b1b;
+  border-left: 3px solid #ef4444;
+}
+
+.alert-warning {
+  background: #fffbeb;
+  color: #92400e;
+  border-left: 3px solid #f59e0b;
+}
+
+.medico-avatar-lg {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 3px solid #f8f9fa;
+}
+
+.medico-avatar-placeholder {
+  width: 120px;
+  height: 120px;
+}
+
+.rating-info {
+  line-height: 1;
+}
+
+.rating-value {
+  font-size: 1.1rem;
+  display: block;
+}
+
+.rating-count {
+  font-size: 0.8rem;
+}
+
+.medico-description {
+  white-space: pre-wrap;
+}
+
+.star.empty {
+  color: #d1d5db !important;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .card-body h2 { font-size: 1.5rem; }
+  .badge { font-size: 0.9rem; padding: 0.5rem 1rem; }
+}

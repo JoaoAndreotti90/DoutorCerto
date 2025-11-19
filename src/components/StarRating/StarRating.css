@@ -1,0 +1,51 @@
+@import url('https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css');
+
+.star-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.star {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--star-size, 30px);
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.star i {
+  line-height: 1;
+  display: block;
+}
+
+.star.filled {
+  color: #fbbf24;
+}
+
+.star.empty {
+  color: #e5e7eb;
+}
+
+.star.half-filled {
+  color: #fbbf24;
+  position: relative;
+}
+
+.star.clickable {
+  cursor: pointer;
+}
+
+.star.clickable:hover {
+  color: #f59e0b;
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .star-container {
+    gap: 3px;
+  }
+}

@@ -1,0 +1,129 @@
+.card {
+  border: none;
+  border-radius: 12px !important;
+  overflow: hidden;
+  background: white;
+  margin-bottom: 1.5rem;
+}
+
+.card.shadow-sm {
+  box-shadow: 0 2px 8px rgba(44, 95, 141, 0.06) !important;
+  transition: box-shadow 0.3s ease;
+}
+
+.card.shadow-sm:hover {
+  box-shadow: 0 4px 16px rgba(44, 95, 141, 0.12) !important;
+}
+
+.card img.rounded-circle {
+  border: 3px solid white;
+  box-shadow: 0 2px 8px rgba(44, 95, 141, 0.15);
+}
+
+.card .bg-white.rounded-circle {
+  background: linear-gradient(135deg, #2c5f8d 0%, #1e4a6d 100%) !important;
+  color: white;
+  border: 3px solid white;
+  box-shadow: 0 2px 8px rgba(44, 95, 141, 0.2);
+}
+
+.card h4 {
+  font-weight: 700;
+  color: #1e3a5f;
+  margin-bottom: 0.5rem;
+  font-size: 1.4rem;
+}
+
+.card .badge {
+  background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%) !important;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.card .text-muted {
+  color: #6b7280 !important;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.card .text-secondary {
+  color: #4b5563 !important;
+  line-height: 1.6;
+}
+
+.card .btn {
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.card .btn-outline-primary {
+  color: #2c5f8d;
+  border: 2px solid #2c5f8d !important;
+  background: white;
+}
+
+.card .btn-outline-primary:hover {
+  background: #2c5f8d;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.card .btn-primary {
+  background: linear-gradient(135deg, #2c5f8d 0%, #1e4a6d 100%) !important;
+  color: white;
+  border: none;
+  box-shadow: 0 2px 6px rgba(44, 95, 141, 0.2);
+}
+
+.card .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(44, 95, 141, 0.3);
+}
+
+.medico-avatar {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 2px solid white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.medico-avatar-placeholder {
+  width: 80px;
+  height: 80px;
+}
+
+.medico-name {
+  cursor: pointer;
+}
+
+.medico-rating-count {
+  font-size: 0.85rem;
+}
+
+.medico-info-text {
+  font-size: 0.9rem;
+}
+
+@media (min-width: 768px) {
+  .card .border-start-md {
+    border-left: 1px solid #e5e7eb !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .card h4 {
+    font-size: 1.2rem;
+  }
+
+  .card .btn {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}

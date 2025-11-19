@@ -1,0 +1,156 @@
+.container.mt-5 {
+  animation: fadeIn 0.5s ease-out;
+}
+
+h2 {
+  font-weight: 700;
+  color: #1e3a5f;
+  margin-bottom: 0.75rem;
+}
+
+.text-muted {
+  color: #6b7280 !important;
+  font-size: 1rem;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  background: white;
+}
+
+.card.shadow-sm {
+  box-shadow: 0 2px 10px rgba(44, 95, 141, 0.06) !important;
+}
+
+.table {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.table thead {
+  background: linear-gradient(135deg, #f8fafb 0%, #f1f5f9 100%);
+}
+
+.table thead th {
+  font-weight: 700;
+  color: #1e3a5f;
+  border: none;
+  padding: 1rem 1.5rem;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid #f1f3f5;
+  transition: background 0.2s ease;
+}
+
+.table tbody tr:hover {
+  background: #f8fafb;
+}
+
+.table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.table tbody td {
+  padding: 1rem 1.5rem;
+  vertical-align: middle;
+  color: #4b5563;
+  border: none;
+}
+
+.table tbody td strong {
+  color: #1e3a5f;
+  font-weight: 700;
+}
+
+.badge {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.badge.bg-success {
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%) !important;
+}
+
+.badge.bg-danger {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+}
+
+.badge.bg-warning {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;
+  color: white;
+}
+
+.btn {
+  border-radius: 8px;
+  padding: 0.5rem 1.25rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary {
+  color: #2c5f8d;
+  border: 2px solid #2c5f8d;
+  background: white;
+}
+
+.btn-outline-primary:hover {
+  background: #2c5f8d;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.alert-info {
+  background: linear-gradient(135deg, #f0f7fb 0%, #e8f4f8 100%);
+  border: none;
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  border-left: 3px solid #2c5f8d;
+}
+
+.alert-info h4 {
+  color: #1e3a5f;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.alert-info p {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+.alert-info .btn-primary {
+  background: linear-gradient(135deg, #2c5f8d 0%, #1e4a6d 100%);
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.alert-info .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(44, 95, 141, 0.3);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .table { font-size: 0.85rem; }
+  .table thead th, .table tbody td { padding: 0.875rem; }
+  h2 { font-size: 1.75rem; }
+}

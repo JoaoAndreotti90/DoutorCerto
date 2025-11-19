@@ -1,0 +1,95 @@
+.container.mt-5 {
+  animation: fadeIn 0.5s ease-out;
+}
+
+h1 {
+  font-weight: 800;
+  color: #1e3a5f;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 1.1rem;
+  color: #6b7280;
+  margin-bottom: 2.5rem;
+}
+
+.card.h-100 {
+  border: none;
+  border-radius: 12px;
+  background: white;
+  transition: all 0.3s ease;
+}
+
+.card.h-100.shadow-sm {
+  box-shadow: 0 3px 12px rgba(44, 95, 141, 0.06) !important;
+}
+
+.card.h-100:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 24px rgba(44, 95, 141, 0.12) !important;
+}
+
+.card-body {
+  padding: 2.5rem;
+}
+
+.card-title {
+  font-weight: 700;
+  color: #1e3a5f;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.card-text {
+  color: #6b7280;
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  border-radius: 8px;
+  padding: 0.75rem 2rem;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #2c5f8d 0%, #1e4a6d 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 2px 8px rgba(44, 95, 141, 0.2);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(44, 95, 141, 0.3);
+}
+
+.btn-outline-primary {
+  color: #2c5f8d;
+  border: 2px solid #2c5f8d;
+  background: white;
+}
+
+.btn-outline-primary:hover {
+  background: #2c5f8d;
+  color: white;
+  transform: translateY(-2px);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  h1 { font-size: 2rem; }
+  p { font-size: 1rem; }
+  .card-body { padding: 2rem; }
+  .card-title { font-size: 1.3rem; }
+  .btn { width: 100%; }
+}
