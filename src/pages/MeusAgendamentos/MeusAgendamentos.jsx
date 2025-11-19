@@ -1,12 +1,11 @@
-import { useState, useEffect } from 'react';
-import { Card, Table, Alert, Spinner, Badge, Button } from 'react-bootstrap';
-import { useNavigate } from 'react-router-dom';
-import { supabase } from '../../supabaseClient';
-import { useAuth } from '../../context/AuthContext';
-import './MeusAgendamentos.css';
+import { useState, useEffect } from "react";
+import { Card, Table, Alert, Spinner, Badge, Button } from "react-bootstrap";
+import { useNavigate } from "react-router-dom";
+import { supabase } from "../../supabaseClient";
+import { useAuth } from "../../context/AuthContext";
+import "./MeusAgendamentos.css";
 
 function MeusAgendamentos() {
-
   const { user } = useAuth();
   const navigate = useNavigate();
   const [agendamentos, setAgendamentos] = useState([]);
@@ -19,24 +18,26 @@ function MeusAgendamentos() {
 
       try {
         setLoading(true);
-    
+
         const { data, error: fetchError } = await supabase
-          .from('agendamentos')
-          .select(`
+          .from("agendamentos")
+          .select(
+            `
             *,
             medicos ( id, nome_completo, especialidade )
-          `)
-          .eq('paciente_id', user.id)
-          .order('data_hora', { ascending: true });
+          `
+          )
+          .eq("paciente_id", user.id)
+          .order("data_hora", { ascending: true });
 
         if (fetchError) throw fetchError;
 
         setAgendamentos(data || []);
       } catch (err) {
-        console.error('Erro ao buscar agendamentos:', err);
-        setError('Não foi possível carregar seus agendamentos.');
+        console.error("Erro ao buscar agendamentos:", err);
+        setError("Não foi possível carregar seus agendamentos.");
       } finally {
-        setLoading(false); 
+        setLoading(false);
       }
     };
 
@@ -46,7 +47,16 @@ function MeusAgendamentos() {
   const formatarData = (dataString) => {
     try {
       const data = new Date(dataString);
-      return data.toLocaleDateString('pt-BR') + ' às ' + data.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+      return data
+        .toLocaleString("pt-BR", {
+          day: "2-digit",
+          month: "2-digit",
+          year: "numeric",
+          hour: "2-digit",
+          minute: "2-digit",
+          timeZone: "UTC",
+        })
+        .replace(",", " às");
     } catch (e) {
       return dataString;
     }
@@ -55,7 +65,9 @@ function MeusAgendamentos() {
   return (
     <main className="container mt-5">
       <h2 className="mb-4">Meus Agendamentos</h2>
-      <p className="text-muted mb-4">Acompanhe o histórico e status das suas consultas.</p>
+      <p className="text-muted mb-4">
+        Acompanhe o histórico e status das suas consultas.
+      </p>
 
       {loading && (
         <div className="text-center py-5">
@@ -69,7 +81,9 @@ function MeusAgendamentos() {
         <Alert variant="info" className="text-center py-5">
           <h4>Você ainda não tem consultas marcadas.</h4>
           <p>Que tal procurar um médico agora?</p>
-          <Button variant="primary" href="/">Buscar Médico</Button>
+          <Button variant="primary" href="/">
+            Buscar Médico
+          </Button>
         </Alert>
       )}
 
@@ -93,24 +107,29 @@ function MeusAgendamentos() {
                       <strong>{formatarData(item.data_hora)}</strong>
                     </td>
                     <td>
-                      {item.medicos?.nome_completo || 'Médico não informado'}
+                      {item.medicos?.nome_completo || "Médico não informado"}
                     </td>
+                    <td>{item.medicos?.especialidade || "-"}</td>
                     <td>
-                      {item.medicos?.especialidade || '-'}
-                    </td>
-                    <td>
-                      <Badge bg={
-                        item.status === 'confirmado' ? 'success' : 
-                        item.status === 'cancelado' ? 'danger' : 'warning'
-                      }>
-                        {item.status ? item.status.toUpperCase() : 'PENDENTE'}
+                      <Badge
+                        bg={
+                          item.status === "confirmado"
+                            ? "success"
+                            : item.status === "cancelado"
+                            ? "danger"
+                            : "warning"
+                        }
+                      >
+                        {item.status ? item.status.toUpperCase() : "PENDENTE"}
                       </Badge>
                     </td>
                     <td className="text-end pe-4">
-                      <Button 
-                        variant="outline-primary" 
+                      <Button
+                        variant="outline-primary"
                         size="sm"
-                        onClick={() => navigate(`/perfil-medico/${item.medico_id}`)}
+                        onClick={() =>
+                          navigate(`/perfil-medico/${item.medico_id}`)
+                        }
                         aria-label={`Ver perfil do médico ${item.medicos?.nome_completo}`}
                       >
                         Ver Perfil
