@@ -1,70 +1,54 @@
-# Getting Started with Create React App
+# 🏥 DoutorCerto - Plataforma de Gestão de Saúde
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<div align="center">
+  <img src="./capa-projeto.png" alt="Capa do Projeto" width="100%">
+  <br><br>
+  
+  <a href="https://doutor-certo.vercel.app/para-medicos">
+    <img src="https://img.shields.io/badge/VER_DEMO_ONLINE-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Ver Demo">
+  </a>
+</div>
 
-## Available Scripts
+<br>
 
-In the project directory, you can run:
+## 📄 Sobre o Projeto
+O **DoutorCerto** é uma Single Page Application (SPA) desenvolvida para facilitar a gestão de clínicas médicas. O sistema permite o agendamento de consultas, cadastro de pacientes e médicos, e oferece um dashboard administrativo seguro.
 
-### `npm start`
+O foco principal foi criar uma arquitetura escalável no Front-end, garantindo alta performance e segurança nos dados dos pacientes.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🚀 Funcionalidades Principais
+* ✅ **Autenticação Segura:** Login e cadastro de usuários (Médicos/Pacientes).
+* ✅ **Dashboard Interativo:** Visualização rápida de consultas do dia.
+* ✅ **Agendamento em Tempo Real:** Atualização instantânea de horários disponíveis.
+* ✅ **Responsividade:** Layout adaptado para Desktop e Mobile (Mobile First).
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🛠️ Tecnologias Utilizadas
 
-### `npm run build`
+**Front-end:**
+* ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) **React.js** (Hooks, Context API)
+* ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) **JavaScript (ES6+)**
+* ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) **CSS3 / Styled Components**
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+**Back-end & Serviços:**
+* ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) **Supabase** (Banco de dados e Auth)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📦 Como rodar o projeto localmente
 
-### `npm run eject`
+```bash
+# Clone este repositório
+$ git clone [https://github.com/JoaoAndreotti90/DoutorCerto.git](https://github.com/JoaoAndreotti90/DoutorCerto.git)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+# Acesse a pasta do projeto no terminal/cmd
+$ cd DoutorCerto
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+# Instale as dependências
+$ npm install
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# Execute a aplicação
+$ npm start
